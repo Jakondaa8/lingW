@@ -1,0 +1,1 @@
+# LinguaTrip Trainer\n\nWords parsed from: LinguaTrip-3000 слов для Intermediate-2024.a4.pdf\nTotal words parsed: 2746\nGenerated at: 2025-09-01T12:35:48.008733Z\n
